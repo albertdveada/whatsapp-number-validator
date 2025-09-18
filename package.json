@@ -1,0 +1,21 @@
+{
+    "name": "whatsapp-validator",
+    "version": "1.0.0",
+    "description": "WhatsApp Number Validator CLI",
+    "main": "run.js",
+    "type": "module",
+    "scripts": {
+        "start": "node run.js"
+    },
+    "author": "Albert Devada",
+    "license": "MIT",
+    "dependencies": {
+        "@hapi/boom": "^10.0.1",
+        "@whiskeysockets/baileys": "^6.7.9",
+        "dayjs": "^1.11.13",
+        "figlet": "^1.7.0",
+        "p-limit": "^5.0.0",
+        "qrcode-terminal": "^0.12.0",
+        "pino": "^9.4.0"
+    }
+}
