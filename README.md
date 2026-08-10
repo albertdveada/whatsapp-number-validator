@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/albertdveada/whatsapp-number-validator" target="_blank"><img src="https://static.whatsapp.net/rsrc.php/yZ/r/JvsnINJ2CZv.svg" width="400" alt="WhatsApp Logo"></a></p>
+<p align="center"><a href="https://github.com/albertdveada/whatsapp-number-validator" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/WhatsApp_logo.svg/250px-WhatsApp_logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="400" alt="WhatsApp Logo"></a></p>
 
 <p align="center">
   <a href="https://nodejs.org/en/"><img src="https://img.shields.io/badge/Node.js-v18.x-green?logo=node.js&logoColor=white" alt="Node.js Version"></a>
